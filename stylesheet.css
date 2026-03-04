@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* banner er upr */
+.nyc{
+    background:linear-gradient(rgba(7, 2, 17, 1),rgba(7, 2, 17, 0)),url(Banner\ Image.png);
+    height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.bn h1 h6{
+    margin: 0px ;
+    line-height: .5;
+    padding: 0;
+}
+
+.nt{
+    font-size: 32px;
+    color: white;
+}
+.nt2{
+    font-size: 72px;
+    color: white;
+}
+/* shared tags */
+.width{
+    max-width: 1320px;
+    margin: 0 auto;
+}
+/* offer box  */
+.off-box{
+  height: 800px;
+  width: 800px;
+background-image: url(m.png);
+background-repeat: no-repeat;
+background-position: bottom;
+  margin: 120px auto;
+  text-align: center;
+
+}
+.off-title{
+    font-size: 88px ;
+    font-weight: 800;
+    color: rgba(255, 0, 0, 1);
+}
+.off-letter{
+    font-size: 24px ;
+    color:rgba(255, 0, 0, 1);
+    font-weight: 400;
+}
+.off-dis{
+    font-size: 48px ;
+    font-weight: 700;
+    color:rgba(7, 2, 17, 1);
+}
+/* party part */
+.party-letter{
+    
+    margin: 120px auto;
+    /* background-color: rgb(124, 80, 15); */
+     width: 50%;
+}
+.party-box{
+   width: 1320px;
+   height: 600px;
+   /* background-color: black; */
+  display: flex;
+  background: linear-gradient(to left,rgba(7, 2, 17, 0),rgba(7, 2, 17, 1)),url(Vectorrr.png);
+  margin-bottom: 125px;
+  border-radius: 15px;
+}
+
+.Pw{
+    font-size: 64px;
+    color: white;
+
+
+    
+}
+.Pw2{
+    font-size: 20px;
+    color: white;
+    line-height: 30px;
+  
+    
+}
+.party-letter a{
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+}
+.party-im{
+   margin: 70px auto; 
+}
+
+
+
+
+/* address part */
+
+.bci{
+    width: 1320px;
+    height: 500px;
+    background: linear-gradient(rgba(255, 0, 0, 0.438) 0%,rgba(255, 0, 0, 0) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bci p span{
+    color: red;
+    font-size: 32px;
+}
+.st{
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.btn{
+    height: 56px;
+    width: 167px;
+background-color:red;
+   font-size: 25px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+/* text decoration part */
+.text-dec{
+    align-items: center;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    display: block;
+   
+}
+
+
+/* coming soon */
+.year-box{
+
+   height: 463px;
+   background-color: red;
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+     background: linear-gradient(rgba(255, 0, 0, 0.24) 0%,rgba(255, 0, 0, 0) 100%);
+        margin-top: 120px;
+       
+      border-radius: 15px;
+
+    }
+    .year-box div{
+    width: 33%;
+    }
+.offe{
+    line-height: 80px;
+    margin-left: 20px;
+}
+
+.first{
+    font-size: 24px;
+    color: rgb(233, 10, 10);
+        font-weight: 400;
+
+}
+.title{
+    font-size: 48px;
+    color: rgb(7, 2, 17);
+    font-weight: 700;
+}
+.des{
+    font-size: 20px;
+    color: rgba(50, 50, 51, 0.815);
+    font-weight: 400;
+    line-height: 30px;
+
+}
+.img{
+    border: 15px solid red;
+    border-radius: 50%;
+    padding: 35px;
+    height: 365px;
+    width: 365px;
+    /* position: center;
+    overflow: hidden;
+    object-fit: cover; */
+}
+.img img{
+    width: 100%;
+    height: 100%;
+}
+.year{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+   
+}
+h2{
+    font-size: 48px;
+    color: rgb(236, 10, 10);
+    font-weight: 800;
+}
+/* holiday box part  */
+.holiday-box{
+    text-align: center;
+    margin-top: 120px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.hol-background{
+     background: url(Group\ 75.png),url(Rectangle\ 2.png),url(Group\ 44.png),url(Rectangle\ 1.png);
+        background-position:bottom left,bottom,700px 100px,top right;
+     height: 670px;
+     background-repeat: no-repeat;
+}
+.holiday-box h1 span{
+    color: red;
+}
+.holiday-tlt{
+    font-size: 72px;
+    color: rgb(7, 2, 17);
+    font-weight: 500;
+}
+/* gift box part */
+.gift-box{
+    margin-top: 120px;
+}
+.gift-tlt{
+    font-size: 32px;
+    color: red;
+}
+.gift-heading{
+    font-size: 48px;
+    color: rgb(7, 2, 17);
+}
+.gift-des{
+    font-size: 20px;
+    color: rgba(50, 50, 51, 0.815);
+}
+
+.img-container{
+    grid-template-columns: repeat(3,2fr);
+    display: grid;
+}
+/* search box part  */
+.search-box{
+    height: 620px;
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sea-de{
+  text-align: center;
+}
+.box-e{
+   display: flex;
+   border: 1px solid red;
+   border-radius: 5px;
+   overflow: hidden;
+   max-width: 400px;
+  margin-left: 100px;
+}
+.box-e button{
+    padding: 10px 20px; 
+     border: none;
+    background-color: rgb(245, 19, 19);
+    color: aliceblue;
+    cursor: pointer;
+
+}
+.box-e input{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline:none;
+}
+/* footer part */
+.foot{
+    background-color: rgba(7, 2, 17, 1);
+    color: aliceblue;
+    height: 620px; 
+}
+.footer-txt{
+    display: flex;
+    justify-content: space-between;
+    top: 30%;
+    align-items: center;
+}
+.right  {
+    /* display: flex;
+  align-items: center; */
+}
+.footer-txt p{
+    margin: 100px;
+}
+.foot-icon{
+    margin: 50px 40%;
+    display: flex;
+}
+.footer-end{
+    display: flex;
+    justify-content: space-between;
+    margin: 150px 100px;
+}
